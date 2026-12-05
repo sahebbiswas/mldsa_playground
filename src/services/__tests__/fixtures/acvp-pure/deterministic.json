@@ -1,0 +1,17 @@
+[
+  {
+    "variant": "ML-DSA-44",
+    "publicKeySha256": "9f107644c1084526af3bc8098680b05499a2325a644e388fb4f970e058d19d46",
+    "signatureSha256": "26c217e03cb73caa42e36ae311b8691ad978e87dea20423c616be31fad1100e2"
+  },
+  {
+    "variant": "ML-DSA-65",
+    "publicKeySha256": "d666806e11cee19a7c989f7445f90dd419cf4d2d51db8c0fdb4c0f0a542238c9",
+    "signatureSha256": "cd04775c5607b65bdcf8953b23e901b529c05296e9ad4f96d65e5ef30ece9170"
+  },
+  {
+    "variant": "ML-DSA-87",
+    "publicKeySha256": "91dc389cfaa01470b7f66eee45a4ae9026d154817c754dfe22298b3fa241ffcd",
+    "signatureSha256": "032be8be8056cf4dc0a34d5d1e6a799c9641b0da9cb6c5f3a125d716fa47b2ca"
+  }
+]
